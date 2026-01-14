@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steg 3: Stora språkmodeller - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 30%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Steg 3 av 10</span>
+        <h1>Stora språkmodeller (LLM)</h1>
+        <p class="text-muted">Tekniken bakom ChatGPT och Claude - hur de förstår och genererar text.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Vad är en LLM?</h2>
+        <p><strong>Large Language Models (LLM)</strong> är neurala nätverk tränade på enorma mängder text för att förstå och generera språk.</p>
+
+        <div class="info-box">
+          <p><strong>Kärnuppgift:</strong> Förutsäga nästa ord. "Himlen är _____" → "blå". Från denna enkla uppgift uppstår förmåliga svar.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Transformer-arkitekturen</h2>
+        <p>Alla moderna LLM:er bygger på <strong>Transformer</strong>-arkitekturen från 2017. Nyckelkomponenter:</p>
+
+        <ul class="feature-list">
+          <li><strong>Self-Attention:</strong> Modellen kan fokusera på relevanta delar av texten, oavsett avstånd</li>
+          <li><strong>Parallell bearbetning:</strong> Hela texten bearbetas samtidigt, inte ord för ord</li>
+          <li><strong>Skalbarhet:</strong> Prestanda ökar med mer data och större modeller</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Viktig terminologi</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🧩 Tokens</h4>
+            <p>Text delas upp i "tokens" - bitar av ord. "Fantastiskt" kan bli ["Fan", "tast", "iskt"]. GPT-4 hanterar ~128K tokens.</p>
+          </div>
+
+          <div class="service-card">
+            <h4>📊 Parametrar</h4>
+            <p>Vikterna i modellen. GPT-4 har uppskattningsvis 1.8 biljoner parametrar. Fler = mer kapacitet.</p>
+          </div>
+
+          <div class="service-card">
+            <h4>🌡️ Temperatur</h4>
+            <p>Styr kreativitet. Låg (0) = deterministiskt. Hög (1+) = mer slumpmässigt och kreativt.</p>
+          </div>
+
+          <div class="service-card">
+            <h4>📏 Kontextfönster</h4>
+            <p>Hur mycket text modellen "minns" i en konversation. Claude: 200K tokens, GPT-4: 128K tokens.</p>
+          </div>
+
+          <div class="service-card">
+            <h4>⚙️ Prompting</h4>
+            <p>Konsten att formulera instruktioner för att få bästa resultat. "Prompt engineering" är en egen disciplin.</p>
+          </div>
+
+          <div class="service-card">
+            <h4>🔄 Fine-tuning</h4>
+            <p>Vidarträna en modell på specifik data för att specialisera den för en uppgift.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Träningsprocessen för LLM:er</h2>
+        <table class="comparison-table">
+          <tr>
+            <th>Fas</th>
+            <th>Beskrivning</th>
+          </tr>
+          <tr>
+            <td>1. Pre-training</td>
+            <td>Tränas på internet-skala text (böcker, webb, kod). Lär sig språk och kunskap.</td>
+          </tr>
+          <tr>
+            <td>2. Fine-tuning</td>
+            <td>Tränas på specifika instruktioner och svar för att bli hjälpsam.</td>
+          </tr>
+          <tr>
+            <td>3. RLHF</td>
+            <td>Reinforcement Learning from Human Feedback - människor betygsätter svar.</td>
+          </tr>
+          <tr>
+            <td>4. Safety training</td>
+            <td>Träning för att undvika skadligt innehåll och följa riktlinjer.</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="content-section">
+        <h2>Styrkor och svagheter</h2>
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>✅ Styrkor</h4>
+            <ul class="feature-list">
+              <li>Extremt god på språk</li>
+              <li>Bred kunskap</li>
+              <li>Anpassningsbar</li>
+              <li>Kreativ</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <h4>⚠️ Svagheter</h4>
+            <ul class="feature-list">
+              <li>Hallucinationer (hittar på)</li>
+              <li>Inget minne mellan sessioner</li>
+              <li>Kunskap har cutoff-datum</li>
+              <li>Kan vara översäkert felaktig</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Vad är en LLM:s grundläggande uppgift under träning?</p>
+        <div class="quiz-options">
+          <div class="quiz-option">Förstå meningen av text</div>
+          <div class="quiz-option" data-correct="true">Förutsäga nästa ord i en text</div>
+          <div class="quiz-option">Översätta mellan språk</div>
+          <div class="quiz-option">Klassificera text i kategorier</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-02.html" class="btn btn-secondary">← Föregående</a>
+        <a href="step-04.html" class="btn btn-primary">Nästa steg →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

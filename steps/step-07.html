@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steg 7: Bildgenerering - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 70%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Steg 7 av 10</span>
+        <h1>Bildgenerering</h1>
+        <p class="text-muted">Skapa bilder från textbeskrivningar med AI-drivna verktyg.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Hur fungerar det?</h2>
+        <p>Bildgenererande AI använder <strong>diffusionsmodeller</strong> som lärt sig att omvandla textbeskrivningar till bilder. Du skriver en "prompt" och AI:n skapar en bild.</p>
+
+        <div class="info-box">
+          <p><strong>Exempel-prompt:</strong> "En katt som läser en bok i ett mysigt bibliotek, digital art, varm belysning"</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Ledande bildverktyg</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🎨 DALL-E 3</h4>
+            <p>OpenAIs bildgenerator, integrerad i ChatGPT. Utmärkt på att följa komplexa instruktioner och text i bilder.</p>
+            <div class="tags">
+              <span class="tag">ChatGPT Plus</span>
+              <span class="tag">Text i bilder</span>
+            </div>
+            <a href="https://chat.openai.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="dalle">Testa DALL-E →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🌈 Midjourney</h4>
+            <p>Ledande för estetik och konstnärlighet. Skapar fantastiska bilder med unik stil. Används via Discord.</p>
+            <div class="tags">
+              <span class="tag">$10-60/mån</span>
+              <span class="tag">Konstnärlig</span>
+            </div>
+            <a href="https://midjourney.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="midjourney">Testa Midjourney →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>⚡ Stable Diffusion</h4>
+            <p>Open source-modell du kan köra lokalt. Extremt anpassningsbar med många varianter och plugins.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Open Source</span>
+              <span class="tag">Lokalt</span>
+            </div>
+            <a href="https://stability.ai" target="_blank" rel="noopener" class="btn btn-demo" data-service="stability">Testa Stability →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>💡 Ideogram</h4>
+            <p>Specialiserad på text i bilder - logotyper, affischer, skyltar. Bäst i klassen för typografi.</p>
+            <div class="tags">
+              <span class="tag">Gratis tier</span>
+              <span class="tag">Text-fokus</span>
+            </div>
+            <a href="https://ideogram.ai" target="_blank" rel="noopener" class="btn btn-demo" data-service="ideogram">Testa Ideogram →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🎭 Leonardo AI</h4>
+            <p>Kraftfullt verktyg för spelutveckling och concept art. Finjusterbara modeller och stilar.</p>
+            <div class="tags">
+              <span class="tag">Gratis tier</span>
+              <span class="tag">Spel/Concept</span>
+            </div>
+            <a href="https://leonardo.ai" target="_blank" rel="noopener" class="btn btn-demo" data-service="leonardo">Testa Leonardo →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🖼️ Adobe Firefly</h4>
+            <p>Adobes AI-generator, integrerad i Photoshop. Fokus på kommersiellt säkra bilder.</p>
+            <div class="tags">
+              <span class="tag">Gratis tier</span>
+              <span class="tag">Adobe-integration</span>
+            </div>
+            <a href="https://firefly.adobe.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="firefly">Testa Firefly →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🍌 Nano Banana</h4>
+            <p>Googles virala bildgenerator, integrerad i Gemini. Extremt bra på fotorealism och bildredigering. Kan blanda upp till 14 bilder.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">Fotorealistisk</span>
+            </div>
+            <a href="https://gemini.google.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="nano-banana">Testa Nano Banana →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Jämförelse</h2>
+        <table class="comparison-table">
+          <tr>
+            <th>Verktyg</th>
+            <th>Bäst för</th>
+            <th>Pris</th>
+          </tr>
+          <tr>
+            <td>DALL-E 3</td>
+            <td>Text i bilder, instruktioner</td>
+            <td>ChatGPT Plus ($20)</td>
+          </tr>
+          <tr>
+            <td>Midjourney</td>
+            <td>Konstnärlighet, estetik</td>
+            <td>$10-60/månad</td>
+          </tr>
+          <tr>
+            <td>Stable Diffusion</td>
+            <td>Anpassning, lokalt</td>
+            <td>Gratis (open source)</td>
+          </tr>
+          <tr>
+            <td>Ideogram</td>
+            <td>Text och typografi</td>
+            <td>Gratis tier</td>
+          </tr>
+          <tr>
+            <td>Nano Banana</td>
+            <td>Fotorealism, bildredigering</td>
+            <td>Gratis (via Gemini)</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="content-section">
+        <h2>Tips för bra prompts</h2>
+        <ul class="feature-list">
+          <li><strong>Var beskrivande:</strong> "En rödhårig kvinna" → "En kvinna med långt, lockigt rött hår, gröna ögon"</li>
+          <li><strong>Ange stil:</strong> "fotorealistisk", "digital art", "akvarell", "manga-stil"</li>
+          <li><strong>Belysning:</strong> "dramatisk belysning", "golden hour", "neonljus"</li>
+          <li><strong>Komposition:</strong> "porträtt", "vidvinkel", "närbild", "ovanifrån"</li>
+          <li><strong>Referera artister:</strong> "i stil med Studio Ghibli" eller "som Greg Rutkowski"</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>💡 Prompt-exempel</h2>
+        <p>Kopiera och anpassa dessa promptar för bildgenerering:</p>
+
+        <div class="info-box">
+          <p><strong>Landskapsfoto:</strong><br>
+          "A serene mountain landscape at sunset, snow-capped peaks reflected in a crystal clear lake, photorealistic, 4K, dramatic lighting, golden hour"</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Logotypdesign:</strong><br>
+          "Logo design for a sustainable coffee company called 'Green Bean', minimalist, vector art, earth tones, clean background, professional"</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Illustration:</strong><br>
+          "A cozy reading nook with a cat sleeping on a velvet armchair, warm afternoon light streaming through a window, Studio Ghibli style, soft colors"</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Produktbild:</strong><br>
+          "Product photography of a luxury perfume bottle, marble surface, soft studio lighting, high-end cosmetics aesthetic, 8K, professional"</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Porträtt:</strong><br>
+          "Portrait of an elderly woman with kind eyes and silver hair, natural wrinkles, warm smile, Rembrandt lighting, oil painting style"</p>
+        </div>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Vilken tjänst är bäst om du vill ha exakt text (som en logotyp) i din bild?</p>
+        <div class="quiz-options">
+          <div class="quiz-option">Midjourney</div>
+          <div class="quiz-option">Stable Diffusion</div>
+          <div class="quiz-option" data-correct="true">Ideogram</div>
+          <div class="quiz-option">Leonardo AI</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-06.html" class="btn btn-secondary">← Föregående</a>
+        <a href="step-08.html" class="btn btn-primary">Nästa steg →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steg 2: Maskininlärning - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 20%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Steg 2 av 10</span>
+        <h1>Maskininlärning</h1>
+        <p class="text-muted">Hur datorer lär sig från data istället för att programmeras med explicita regler.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Vad är maskininlärning?</h2>
+        <p><strong>Maskininlärning (ML)</strong> är en del av AI där datorer lär sig mönster från data istället för att följa förprogrammerade regler.</p>
+
+        <div class="info-box">
+          <p><strong>Traditionell programmering:</strong> Regler + Data → Svar<br>
+          <strong>Maskininlärning:</strong> Data + Svar → Regler (modell)</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Tre typer av lärande</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>👨‍🏫 Supervised Learning</h4>
+            <p>Modellen tränas med märkta data - den vet "rätt svar" under träningen.</p>
+            <div class="tags">
+              <span class="tag">Bildklassificering</span>
+              <span class="tag">Spamfilter</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🔍 Unsupervised Learning</h4>
+            <p>Modellen hittar mönster i omärkta data utan "facit".</p>
+            <div class="tags">
+              <span class="tag">Klustring</span>
+              <span class="tag">Anomalidetektering</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🎮 Reinforcement Learning</h4>
+            <p>Modellen lär sig genom trial-and-error och belöningar.</p>
+            <div class="tags">
+              <span class="tag">Spel-AI</span>
+              <span class="tag">Robotik</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Neurala nätverk</h2>
+        <p>De flesta moderna AI-system använder <strong>neurala nätverk</strong> - matematiska modeller inspirerade av hjärnans struktur.</p>
+
+        <ul class="feature-list">
+          <li><strong>Neuroner:</strong> Noder som tar emot, bearbetar och skickar vidare signaler</li>
+          <li><strong>Lager:</strong> Neuroner organiserade i input, dolda och output-lager</li>
+          <li><strong>Vikter:</strong> Styrkan på kopplingar mellan neuroner (det som "lärs")</li>
+          <li><strong>Träning:</strong> Justering av vikter för att minimera fel</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>Deep Learning</strong> = Neurala nätverk med många dolda lager. Det är detta som driver ChatGPT, bildgenerering och det mesta av modern AI.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Träningsprocessen</h2>
+        <table class="comparison-table">
+          <tr>
+            <th>Steg</th>
+            <th>Beskrivning</th>
+          </tr>
+          <tr>
+            <td>1. Data</td>
+            <td>Samla in och förbereda träningsdata</td>
+          </tr>
+          <tr>
+            <td>2. Forward pass</td>
+            <td>Kör data genom nätverket, få en prediktion</td>
+          </tr>
+          <tr>
+            <td>3. Beräkna fel</td>
+            <td>Jämför prediktion med rätt svar (loss)</td>
+          </tr>
+          <tr>
+            <td>4. Backpropagation</td>
+            <td>Beräkna hur varje vikt bidrog till felet</td>
+          </tr>
+          <tr>
+            <td>5. Uppdatera vikter</td>
+            <td>Justera vikter för att minska felet</td>
+          </tr>
+          <tr>
+            <td>6. Upprepa</td>
+            <td>Kör tusentals-miljontals gånger</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Om du vill lära en AI att känna igen hundar i bilder, och du har tusentals bilder märkta som "hund" eller "inte hund" - vilken typ av lärande är det?</p>
+        <div class="quiz-options">
+          <div class="quiz-option" data-correct="true">Supervised Learning (märkta data med "facit")</div>
+          <div class="quiz-option">Unsupervised Learning (hitta mönster utan facit)</div>
+          <div class="quiz-option">Reinforcement Learning (lärande genom belöningar)</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-01.html" class="btn btn-secondary">← Föregående</a>
+        <a href="step-03.html" class="btn btn-primary">Nästa steg →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

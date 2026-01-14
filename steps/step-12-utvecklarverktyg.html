@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonus: Utvecklarverktyg - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 100%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Bonus: Utvecklare</span>
+        <h1>AI-verktyg för utvecklare</h1>
+        <p class="text-muted">MCP, Skills och moderna utvecklarplattformar - så kopplar du AI till dina verktyg.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Varför specialverktyg för utvecklare?</h2>
+        <p>Som utvecklare räcker det sällan att bara chatta med en AI. Du vill att den ska förstå din kodbas, köra kommandon, läsa dokumentation och integrera med dina verktyg. Det är här specialiserade utvecklarverktyg kommer in.</p>
+        <div class="info-box">
+          <p><strong>Om denna guide:</strong> Detta är en översikt på introduktionsnivå. Vi går igenom grunderna och varför dessa verktyg är viktiga - inte djupa tekniska detaljer.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>MCP - Model Context Protocol</h2>
+        <p>Tänk på MCP som <strong>USB för AI</strong> - en universell standard för hur AI-system kopplar till verktyg och datakällor. Istället för att bygga separata integrationer för varje AI-verktyg räcker det med en MCP-server som fungerar överallt.</p>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🔌 Vad är MCP?</h4>
+            <p>Model Context Protocol är en öppen standard från Anthropic (november 2024). Den standardiserar hur AI kopplar till verktyg och datakällor.</p>
+            <div class="tags">
+              <span class="tag">Öppen standard</span>
+              <span class="tag">Anthropic</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🤝 Bred adoption</h4>
+            <p>OpenAI, Microsoft (VS Code) och många andra har anammat MCP. Det fungerar i Claude Code, Copilot, ChatGPT Desktop och fler.</p>
+            <div class="tags">
+              <span class="tag">OpenAI</span>
+              <span class="tag">VS Code</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>♻️ Bygg en gång</h4>
+            <p>Istället för separata integrationer per AI-verktyg räcker det med en MCP-server som fungerar överallt. Bygg en gång, använd överallt.</p>
+            <div class="tags">
+              <span class="tag">Effektivitet</span>
+              <span class="tag">Portabilitet</span>
+            </div>
+          </div>
+        </div>
+
+        <h3>Före och efter MCP</h3>
+        <table class="comparison-table">
+          <tr>
+            <th>Före MCP</th>
+            <th>Med MCP</th>
+          </tr>
+          <tr>
+            <td>Separat integration per verktyg</td>
+            <td>En integration, många verktyg</td>
+          </tr>
+          <tr>
+            <td>Olika protokoll överallt</td>
+            <td>Gemensam standard</td>
+          </tr>
+          <tr>
+            <td>Leverantörslåsning</td>
+            <td>Full portabilitet</td>
+          </tr>
+          <tr>
+            <td>Komplex underhåll</td>
+            <td>Enklare uppdateringar</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="content-section">
+        <h2>Claude Skills & Slash Commands</h2>
+        <p>Claude erbjuder två sätt att utöka funktionaliteten: <strong>Skills</strong> som anropas automatiskt baserat på kontext, och <strong>Slash Commands</strong> som du startar explicit.</p>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🧠 Skills</h4>
+            <p>Markdown-baserade guider som lär Claude specifika uppgifter. Claude väljer själv när de är relevanta och använder dem automatiskt.</p>
+            <div class="tags">
+              <span class="tag">Auto-anrop</span>
+              <span class="tag">Markdown</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>⌨️ Slash Commands</h4>
+            <p>Kommandon du startar explicit med /namn. Perfekt för återkommande uppgifter som kodgranskning, commits eller tester.</p>
+            <div class="tags">
+              <span class="tag">Explicit</span>
+              <span class="tag">/kommando</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Praktiskt exempel:</strong> Skapa en skill som beskriver din kodstil och projektstruktur. Claude kommer automatiskt följa dessa riktlinjer när du kodar. Skapa ett slash command <code>/deploy</code> för att köra ditt deploy-script med ett enda kommando.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>De stora plattformarna</h2>
+        <p>Här är en översikt av utvecklarverktygen från de stora AI-leverantörerna.</p>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🤖 Copilot Agent Mode</h4>
+            <p>Microsofts autonoma kodningsassistent i VS Code. Kan utföra flerstegiga uppgifter självständigt - från planering till implementation.</p>
+            <div class="tags">
+              <span class="tag">Autonom</span>
+              <span class="tag">VS Code</span>
+            </div>
+            <a href="https://github.com/features/copilot" target="_blank" rel="noopener" class="btn btn-demo">Mer om Copilot →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>📚 Copilot Agent Skills</h4>
+            <p>Skapa anpassad kunskap för Copilot genom SKILL.md-filer i projektmappar. Lanserades december 2025.</p>
+            <div class="tags">
+              <span class="tag">SKILL.md</span>
+              <span class="tag">Microsoft</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🟠 Claude Code</h4>
+            <p>Anthropics CLI-verktyg för agentisk kodning. Arbetar direkt i terminalen med full tillgång till filsystem och kommandon.</p>
+            <div class="tags">
+              <span class="tag">Terminal</span>
+              <span class="tag">Agentisk</span>
+            </div>
+            <a href="https://claude.ai/download" target="_blank" rel="noopener" class="btn btn-demo">Ladda ner →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🔵 OpenAI Apps SDK</h4>
+            <p>OpenAIs ramverk för AI-drivna appar. Bygger på MCP-standarden, vilket förenklar integrationer. Lanserades oktober 2025.</p>
+            <div class="tags">
+              <span class="tag">MCP-baserat</span>
+              <span class="tag">OpenAI</span>
+            </div>
+            <a href="https://platform.openai.com" target="_blank" rel="noopener" class="btn btn-demo">OpenAI Platform →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🎨 OpenAI AgentKit</h4>
+            <p>Visuell verktygsbyggare från OpenAI. Skapa AI-agenter genom att koppla ihop komponenter grafiskt - ingen kod krävs.</p>
+            <div class="tags">
+              <span class="tag">Visuell</span>
+              <span class="tag">No-code</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🔍 Perplexity API</h4>
+            <p>Kraftfull sök-API för att integrera AI-driven sökning i dina appar. SDK:er för Python, JavaScript med mera.</p>
+            <div class="tags">
+              <span class="tag">Sök-API</span>
+              <span class="tag">SDK</span>
+            </div>
+            <a href="https://www.perplexity.ai/api-platform" target="_blank" rel="noopener" class="btn btn-demo">Perplexity API →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Verktyg i jämförelse</h2>
+        <table class="comparison-table">
+          <tr>
+            <th>Verktyg</th>
+            <th>Huvudfokus</th>
+            <th>MCP-stöd</th>
+            <th>Kostnad</th>
+          </tr>
+          <tr>
+            <td><strong>GitHub Copilot</strong></td>
+            <td>IDE-integration</td>
+            <td>Ja</td>
+            <td>$10-19/mån</td>
+          </tr>
+          <tr>
+            <td><strong>Claude Code</strong></td>
+            <td>Terminal/Agentisk</td>
+            <td>Ja (skapare)</td>
+            <td>$20/mån</td>
+          </tr>
+          <tr>
+            <td><strong>OpenAI Apps SDK</strong></td>
+            <td>Appbyggande</td>
+            <td>Ja</td>
+            <td>API-priser</td>
+          </tr>
+          <tr>
+            <td><strong>Perplexity API</strong></td>
+            <td>AI-sökning</td>
+            <td>Via SDK</td>
+            <td>Pay-as-you-go</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="content-section">
+        <h2>Kom igång</h2>
+        <p>Redo att börja? Här är några första steg:</p>
+        <ul class="feature-list">
+          <li><strong>Prova Claude Code</strong> - Installera och kör <code>claude</code> i terminalen för agentisk kodning</li>
+          <li><strong>Aktivera Copilot</strong> - Installera tillägget i VS Code och testa Agent Mode</li>
+          <li><strong>Utforska MCP</strong> - Kolla in färdiga MCP-servrar på <a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener">GitHub</a></li>
+          <li><strong>Skapa en skill</strong> - Skriv en SKILL.md eller Claude skill för ditt projekt</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>Lär dig mer:</strong> Anthropic erbjuder gratis kurser om MCP på <a href="https://anthropic.skilljar.com/introduction-to-model-context-protocol" target="_blank" rel="noopener">Anthropic Courses</a>. OpenAI har dokumentation på <a href="https://platform.openai.com/docs" target="_blank" rel="noopener">platform.openai.com</a>.</p>
+        </div>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Vad är huvudfördelen med MCP (Model Context Protocol)?</p>
+        <div class="quiz-options">
+          <div class="quiz-option">Det gör AI-modeller snabbare</div>
+          <div class="quiz-option" data-correct="true">Man kan bygga en integration som fungerar med många AI-verktyg</div>
+          <div class="quiz-option">Det är gratis att använda</div>
+          <div class="quiz-option">Det ersätter behovet av API-nycklar</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-11-svenska-ai.html" class="btn btn-secondary">← Föregående</a>
+        <a href="../index.html" class="btn btn-primary">Tillbaka till start →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

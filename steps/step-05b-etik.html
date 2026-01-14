@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-etik & Risker - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 55%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Bonus: Etik</span>
+        <h1>AI-etik & Risker</h1>
+        <p class="text-muted">Viktiga överväganden kring ansvarsfull användning av AI-teknik.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Varför är AI-etik viktigt?</h2>
+        <p>AI-system fattar allt fler beslut som påverkar människors liv - från anställningar och lån till medicinska diagnoser. Det är avgörande att förstå de etiska utmaningarna för att kunna använda AI ansvarsfullt.</p>
+
+        <div class="info-box">
+          <p><strong>Kom ihåg:</strong> AI är ett verktyg skapat av människor. Det reflekterar våra data, våra fördomar och våra val.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>AI-etik</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>⚖️ Bias & Diskriminering</h4>
+            <p>AI-system kan ärva och förstärka fördomar från träningsdata. Exempel: ansiktsigenkänning som fungerar sämre för vissa hudtoner, eller CV-screening som diskriminerar.</p>
+            <div class="tags">
+              <span class="tag">Träningsdata</span>
+              <span class="tag">Rättvisa</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🔍 Transparens</h4>
+            <p>Många AI-modeller är "svarta lådor" - det är svårt att förstå varför de fattar vissa beslut. Detta kallas "explainability-problemet".</p>
+            <div class="tags">
+              <span class="tag">Black box</span>
+              <span class="tag">XAI</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>👤 Ansvarsfrågor</h4>
+            <p>Vem är ansvarig när AI gör fel? Utvecklaren, användaren, eller företaget? Juridiken hinner inte alltid med tekniken.</p>
+            <div class="tags">
+              <span class="tag">Juridik</span>
+              <span class="tag">Accountability</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Risker & Utmaningar</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🎭 Hallucineringar</h4>
+            <p>LLM:er kan generera övertygande men felaktig information. De "hittar på" fakta, citat och källor som inte existerar.</p>
+            <div class="tags">
+              <span class="tag">Felaktig info</span>
+              <span class="tag">Faktakontroll</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🔐 Dataskydd & Integritet</h4>
+            <p>AI-modeller tränas på enorma datamängder som kan innehålla personlig information. Vem äger din data?</p>
+            <div class="tags">
+              <span class="tag">GDPR</span>
+              <span class="tag">Privacy</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🎬 Deepfakes</h4>
+            <p>AI kan skapa realistiska falska bilder, röster och videor. Risk för desinformation, bedrägeri och förtal.</p>
+            <div class="tags">
+              <span class="tag">Manipulation</span>
+              <span class="tag">Desinformation</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>💼 Arbetsdisruption</h4>
+            <p>AI automatiserar uppgifter som tidigare krävde människor. Vissa jobb försvinner, andra förändras, nya skapas.</p>
+            <div class="tags">
+              <span class="tag">Automatisering</span>
+              <span class="tag">Omställning</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Miljöpåverkan</h2>
+        <p>AI har en betydande miljökostnad som ofta förbises:</p>
+
+        <table class="comparison-table">
+          <tr>
+            <th>Aspekt</th>
+            <th>Påverkan</th>
+          </tr>
+          <tr>
+            <td>Träning av GPT-4</td>
+            <td>Uppskattas till ~50,000 MWh - som 5000 hushåll på ett år</td>
+          </tr>
+          <tr>
+            <td>En ChatGPT-fråga</td>
+            <td>~10x mer energi än en Google-sökning</td>
+          </tr>
+          <tr>
+            <td>Datacenter</td>
+            <td>Kräver enorma mängder vatten för kylning</td>
+          </tr>
+          <tr>
+            <td>CO2-utsläpp</td>
+            <td>AI-industrin växer snabbare än förnybar energi</td>
+          </tr>
+        </table>
+
+        <div class="info-box">
+          <p><strong>Tänk på:</strong> Varje AI-fråga har en miljökostnad. Använd AI medvetet och effektivt.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Best Practices</h2>
+        <p>Så använder du AI ansvarsfullt:</p>
+
+        <ul class="feature-list">
+          <li><strong>Kritiskt tänkande:</strong> Lita inte blint på AI-svar. Ifrågasätt och verifiera.</li>
+          <li><strong>Faktagranskning:</strong> Dubbelkolla alltid fakta, källor och citat från AI.</li>
+          <li><strong>Transparent användning:</strong> Var öppen med när du använder AI-genererat innehåll.</li>
+          <li><strong>Känn till begränsningar:</strong> AI är inte allvetande - den har cutoff-datum och kunskapsluckor.</li>
+          <li><strong>Skydda känslig data:</strong> Dela inte personlig eller konfidentiell information med AI.</li>
+          <li><strong>Mänsklig översyn:</strong> Ha alltid en människa som granskar viktiga AI-beslut.</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Reglering & Framtid</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🇪🇺 EU AI Act</h4>
+            <p>Världens första omfattande AI-lagstiftning. Klassificerar AI-system efter risknivå och ställer krav på transparens.</p>
+          </div>
+
+          <div class="service-card">
+            <h4>🌍 Globala initiativ</h4>
+            <p>FN, OECD och G7 arbetar med internationella riktlinjer för ansvarsfull AI-utveckling.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Vad är "AI-bias"?</p>
+        <div class="quiz-options">
+          <div class="quiz-option">När AI är för långsam</div>
+          <div class="quiz-option" data-correct="true">Systematiska fördomar i AI-system som kan leda till orättvisa resultat</div>
+          <div class="quiz-option">När AI använder för mycket energi</div>
+          <div class="quiz-option">En typ av AI-modell</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-05.html" class="btn btn-secondary">← Föregående</a>
+        <a href="step-06.html" class="btn btn-primary">Nästa steg →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

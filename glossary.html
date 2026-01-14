@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-ordlista - AI-Akademin</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <style>
+    .glossary-search {
+      position: sticky;
+      top: calc(var(--header-height) + 4px);
+      background: var(--bg-primary);
+      padding: var(--space-md) 0;
+      z-index: 50;
+      margin-bottom: var(--space-lg);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: var(--space-md) var(--space-lg);
+      font-size: 1rem;
+      border: 2px solid var(--border);
+      border-radius: var(--border-radius);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      transition: border-color var(--transition);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .glossary-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .glossary-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--border-radius);
+      padding: var(--space-lg);
+      transition: border-color var(--transition);
+    }
+
+    .glossary-item:hover {
+      border-color: var(--accent);
+    }
+
+    .glossary-item.hidden {
+      display: none;
+    }
+
+    .glossary-term {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: var(--space-xs);
+    }
+
+    .glossary-abbr {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: normal;
+      margin-left: var(--space-sm);
+    }
+
+    .glossary-definition {
+      color: var(--text-secondary);
+      margin-bottom: var(--space-sm);
+    }
+
+    .glossary-link {
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .glossary-link::before {
+      content: '→';
+    }
+
+    .letter-header {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: var(--space-xl);
+      margin-bottom: var(--space-md);
+      padding-bottom: var(--space-sm);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .letter-header:first-of-type {
+      margin-top: 0;
+    }
+
+    .no-results {
+      text-align: center;
+      padding: var(--space-2xl);
+      color: var(--text-muted);
+      display: none;
+    }
+
+    .no-results.visible {
+      display: block;
+    }
+
+    .glossary-count {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: var(--space-lg);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 0%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">📚 Referens</span>
+        <h1>AI-ordlista</h1>
+        <p class="text-muted">Alla viktiga begrepp inom AI förklarade på ett enkelt sätt.</p>
+      </div>
+
+      <div class="glossary-search">
+        <input type="text" class="search-input" placeholder="🔍 Sök efter begrepp..." id="glossarySearch" autocomplete="off">
+      </div>
+
+      <p class="glossary-count"><span id="termCount">20</span> begrepp</p>
+
+      <div class="glossary-list" id="glossaryList">
+        <!-- A -->
+        <h2 class="letter-header" data-letter="A">A</h2>
+
+        <div class="glossary-item" data-terms="ai artificiell intelligens artificial intelligence">
+          <div class="glossary-term">AI<span class="glossary-abbr">(Artificiell Intelligens)</span></div>
+          <p class="glossary-definition">Maskiner som kan utföra uppgifter som normalt kräver mänsklig intelligens, som att förstå språk, känna igen mönster och fatta beslut.</p>
+          <a href="steps/step-01.html" class="glossary-link">Läs mer i Steg 1: Vad är AI?</a>
+        </div>
+
+        <div class="glossary-item" data-terms="agi artificiell generell intelligens artificial general intelligence">
+          <div class="glossary-term">AGI<span class="glossary-abbr">(Artificiell Generell Intelligens)</span></div>
+          <p class="glossary-definition">Hypotetisk AI med mänsklig nivå av intelligens inom alla områden. Finns inte ännu men är målet för många AI-forskare.</p>
+          <a href="steps/step-01.html" class="glossary-link">Läs mer i Steg 1: Vad är AI?</a>
+        </div>
+
+        <div class="glossary-item" data-terms="ani artificiell smal intelligens artificial narrow intelligence">
+          <div class="glossary-term">ANI<span class="glossary-abbr">(Artificiell Smal Intelligens)</span></div>
+          <p class="glossary-definition">AI som är expert på EN specifik uppgift. Alla AI-system idag är ANI, inklusive ChatGPT och Claude.</p>
+          <a href="steps/step-01.html" class="glossary-link">Läs mer i Steg 1: Vad är AI?</a>
+        </div>
+
+        <div class="glossary-item" data-terms="asi artificiell superintelligens artificial superintelligence">
+          <div class="glossary-term">ASI<span class="glossary-abbr">(Artificiell Superintelligens)</span></div>
+          <p class="glossary-definition">Hypotetisk AI som överskrider mänsklig intelligens i alla avseenden. Fortfarande science fiction.</p>
+          <a href="steps/step-01.html" class="glossary-link">Läs mer i Steg 1: Vad är AI?</a>
+        </div>
+
+        <!-- B -->
+        <h2 class="letter-header" data-letter="B">B</h2>
+
+        <div class="glossary-item" data-terms="bias partiskhet fördom">
+          <div class="glossary-term">Bias<span class="glossary-abbr">(Partiskhet)</span></div>
+          <p class="glossary-definition">Systematiska fel eller fördomar i AI-system som kan leda till orättvisa eller diskriminerande resultat, ofta på grund av snedvridna träningsdata.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <!-- D -->
+        <h2 class="letter-header" data-letter="D">D</h2>
+
+        <div class="glossary-item" data-terms="deep learning djupinlärning neurala nätverk">
+          <div class="glossary-term">Deep Learning<span class="glossary-abbr">(Djupinlärning)</span></div>
+          <p class="glossary-definition">Maskininlärning med neurala nätverk som har många dolda lager. Driver de flesta moderna AI-system som ChatGPT och bildgenerering.</p>
+          <a href="steps/step-02.html" class="glossary-link">Läs mer i Steg 2: Maskininlärning</a>
+        </div>
+
+        <!-- F -->
+        <h2 class="letter-header" data-letter="F">F</h2>
+
+        <div class="glossary-item" data-terms="fine-tuning finjustering">
+          <div class="glossary-term">Fine-tuning<span class="glossary-abbr">(Finjustering)</span></div>
+          <p class="glossary-definition">Processen att vidarträna en förtränad modell på specifik data för att specialisera den för en viss uppgift eller domän.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <!-- H -->
+        <h2 class="letter-header" data-letter="H">H</h2>
+
+        <div class="glossary-item" data-terms="hallucination hallucination hallucinering">
+          <div class="glossary-term">Hallucination<span class="glossary-abbr">(Hallucinering)</span></div>
+          <p class="glossary-definition">När en AI genererar information som låter övertygande men är faktamässigt felaktig eller påhittad. En vanlig begränsning hos LLM:er.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <!-- K -->
+        <h2 class="letter-header" data-letter="K">K</h2>
+
+        <div class="glossary-item" data-terms="kontextfönster context window kontext">
+          <div class="glossary-term">Kontextfönster<span class="glossary-abbr">(Context Window)</span></div>
+          <p class="glossary-definition">Mängden text (i tokens) som en språkmodell kan "minnas" och bearbeta i en enda konversation. Claude har 200K tokens, GPT-4 har 128K.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <!-- L -->
+        <h2 class="letter-header" data-letter="L">L</h2>
+
+        <div class="glossary-item" data-terms="llm large language model stor språkmodell">
+          <div class="glossary-term">LLM<span class="glossary-abbr">(Large Language Model)</span></div>
+          <p class="glossary-definition">Stora neurala nätverk tränade på enorma mängder text för att förstå och generera språk. GPT-4 och Claude är exempel på LLM:er.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <!-- M -->
+        <h2 class="letter-header" data-letter="M">M</h2>
+
+        <div class="glossary-item" data-terms="ml machine learning maskininlärning">
+          <div class="glossary-term">Maskininlärning<span class="glossary-abbr">(Machine Learning)</span></div>
+          <p class="glossary-definition">En gren av AI där datorer lär sig mönster från data istället för att följa förprogrammerade regler.</p>
+          <a href="steps/step-02.html" class="glossary-link">Läs mer i Steg 2: Maskininlärning</a>
+        </div>
+
+        <!-- N -->
+        <h2 class="letter-header" data-letter="N">N</h2>
+
+        <div class="glossary-item" data-terms="neuralt nätverk neural network nn">
+          <div class="glossary-term">Neuralt nätverk<span class="glossary-abbr">(Neural Network)</span></div>
+          <p class="glossary-definition">Matematiska modeller inspirerade av hjärnans struktur, bestående av sammankopplade "neuroner" som bearbetar information i lager.</p>
+          <a href="steps/step-02.html" class="glossary-link">Läs mer i Steg 2: Maskininlärning</a>
+        </div>
+
+        <!-- P -->
+        <h2 class="letter-header" data-letter="P">P</h2>
+
+        <div class="glossary-item" data-terms="parameter vikt weight">
+          <div class="glossary-term">Parameter<span class="glossary-abbr">(Vikt)</span></div>
+          <p class="glossary-definition">De justerbara värdena i ett neuralt nätverk som "lärs" under träning. GPT-4 har uppskattningsvis 1.8 biljoner parametrar.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <div class="glossary-item" data-terms="prompting prompt engineering">
+          <div class="glossary-term">Prompting<span class="glossary-abbr">(Prompt Engineering)</span></div>
+          <p class="glossary-definition">Konsten att formulera instruktioner till AI för att få bästa möjliga resultat. En viktig färdighet för att använda LLM:er effektivt.</p>
+          <a href="steps/step-06.html" class="glossary-link">Läs mer i Steg 6: Chat & Text</a>
+        </div>
+
+        <!-- R -->
+        <h2 class="letter-header" data-letter="R">R</h2>
+
+        <div class="glossary-item" data-terms="rlhf reinforcement learning human feedback">
+          <div class="glossary-term">RLHF<span class="glossary-abbr">(Reinforcement Learning from Human Feedback)</span></div>
+          <p class="glossary-definition">Träningsmetod där människor betygsätter AI:ns svar för att förbättra kvaliteten och säkerheten. Används av OpenAI och Anthropic.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <div class="glossary-item" data-terms="reinforcement learning förstärkningsinlärning">
+          <div class="glossary-term">Reinforcement Learning<span class="glossary-abbr">(Förstärkningsinlärning)</span></div>
+          <p class="glossary-definition">Inlärningsmetod där AI lär sig genom trial-and-error och belöningar, liknande hur djur lär sig. Används för spel-AI och robotik.</p>
+          <a href="steps/step-02.html" class="glossary-link">Läs mer i Steg 2: Maskininlärning</a>
+        </div>
+
+        <!-- S -->
+        <h2 class="letter-header" data-letter="S">S</h2>
+
+        <div class="glossary-item" data-terms="supervised learning övervakad inlärning">
+          <div class="glossary-term">Supervised Learning<span class="glossary-abbr">(Övervakad inlärning)</span></div>
+          <p class="glossary-definition">Inlärningsmetod där modellen tränas med märkta data - den vet "rätt svar" under träningen. Vanligast inom bildklassificering.</p>
+          <a href="steps/step-02.html" class="glossary-link">Läs mer i Steg 2: Maskininlärning</a>
+        </div>
+
+        <!-- T -->
+        <h2 class="letter-header" data-letter="T">T</h2>
+
+        <div class="glossary-item" data-terms="temperatur temperature kreativitet">
+          <div class="glossary-term">Temperatur<span class="glossary-abbr">(Temperature)</span></div>
+          <p class="glossary-definition">En inställning som styr hur "kreativ" eller slumpmässig AI:ns svar är. Låg (0) = förutsägbart, Hög (1+) = mer varierat och kreativt.</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <div class="glossary-item" data-terms="token tokenisering">
+          <div class="glossary-term">Token</div>
+          <p class="glossary-definition">De minsta enheterna som en språkmodell bearbetar - ungefär 3/4 av ett ord i engelska. "Fantastiskt" kan bli ["Fan", "tast", "iskt"].</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <div class="glossary-item" data-terms="transformer arkitektur attention">
+          <div class="glossary-term">Transformer</div>
+          <p class="glossary-definition">Den neurala nätverks-arkitektur som alla moderna LLM:er bygger på. Introducerades 2017 och revolutionerade NLP genom "self-attention".</p>
+          <a href="steps/step-03.html" class="glossary-link">Läs mer i Steg 3: Stora språkmodeller</a>
+        </div>
+
+        <!-- U -->
+        <h2 class="letter-header" data-letter="U">U</h2>
+
+        <div class="glossary-item" data-terms="unsupervised learning oövervakad inlärning">
+          <div class="glossary-term">Unsupervised Learning<span class="glossary-abbr">(Oövervakad inlärning)</span></div>
+          <p class="glossary-definition">Inlärningsmetod där modellen hittar mönster i omärkta data utan "facit". Används för klustring och anomalidetektering.</p>
+          <a href="steps/step-02.html" class="glossary-link">Läs mer i Steg 2: Maskininlärning</a>
+        </div>
+      </div>
+
+      <div class="no-results" id="noResults">
+        <p>Inga begrepp hittades för din sökning.</p>
+        <p class="text-muted">Prova att söka på något annat.</p>
+      </div>
+
+      <nav class="step-nav">
+        <a href="index.html" class="btn btn-secondary">← Tillbaka till kursen</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="js/progress.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Glossary search functionality
+    const searchInput = document.getElementById('glossarySearch');
+    const glossaryItems = document.querySelectorAll('.glossary-item');
+    const letterHeaders = document.querySelectorAll('.letter-header');
+    const noResults = document.getElementById('noResults');
+    const termCount = document.getElementById('termCount');
+
+    searchInput.addEventListener('input', function() {
+      const query = this.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      glossaryItems.forEach(item => {
+        const terms = item.dataset.terms.toLowerCase();
+        const definition = item.querySelector('.glossary-definition').textContent.toLowerCase();
+        const termName = item.querySelector('.glossary-term').textContent.toLowerCase();
+
+        if (query === '' || terms.includes(query) || definition.includes(query) || termName.includes(query)) {
+          item.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      // Show/hide letter headers based on visible items
+      letterHeaders.forEach(header => {
+        const letter = header.dataset.letter;
+        let hasVisibleItems = false;
+        let nextElement = header.nextElementSibling;
+
+        while (nextElement && !nextElement.classList.contains('letter-header')) {
+          if (nextElement.classList.contains('glossary-item') && !nextElement.classList.contains('hidden')) {
+            hasVisibleItems = true;
+            break;
+          }
+          nextElement = nextElement.nextElementSibling;
+        }
+
+        header.style.display = hasVisibleItems ? '' : 'none';
+      });
+
+      // Show/hide no results message
+      noResults.classList.toggle('visible', visibleCount === 0);
+      termCount.textContent = visibleCount;
+    });
+
+    // Keyboard shortcut: 'G' to focus search
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === '/' || (e.key === 'g' && !e.ctrlKey && !e.metaKey)) {
+        e.preventDefault();
+        searchInput.focus();
+      }
+    });
+  </script>
+</body>
+</html>

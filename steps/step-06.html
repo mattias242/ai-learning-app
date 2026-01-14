@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steg 6: Chat & Text - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 60%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Steg 6 av 10</span>
+        <h1>Chat & Text-tjänster</h1>
+        <p class="text-muted">Praktiska verktyg för att chatta med AI och generera text.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Vad kan du göra?</h2>
+        <ul class="feature-list">
+          <li>Få svar på frågor och förklaringar</li>
+          <li>Skriva och förbättra texter</li>
+          <li>Brainstorma idéer</li>
+          <li>Sammanfatta dokument</li>
+          <li>Översätta mellan språk</li>
+          <li>Få hjälp med analys och research</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Ledande Chat-tjänster</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>💬 ChatGPT</h4>
+            <p>OpenAIs flaggskepp. Mest använda AI-chatten med över 100 miljoner användare. GPT-4o är senaste modellen.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Plus $20/mån</span>
+              <span class="tag">GPT-4o</span>
+            </div>
+            <a href="https://chat.openai.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="chatgpt">Testa ChatGPT →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🟠 Claude</h4>
+            <p>Anthropics AI-assistent. Stark på långa texter, analys och kodning. Sonnet är bäst i klassen för kod.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Pro $20/mån</span>
+              <span class="tag">200K kontext</span>
+            </div>
+            <a href="https://claude.ai" target="_blank" rel="noopener" class="btn btn-demo" data-service="claude">Testa Claude →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🔵 Gemini</h4>
+            <p>Googles AI-chat, tidigare Bard. Integrerad med Google-tjänster. Kan söka på webben i realtid.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Advanced $22/mån</span>
+              <span class="tag">Google-integration</span>
+            </div>
+            <a href="https://gemini.google.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="gemini">Testa Gemini →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🔍 Perplexity</h4>
+            <p>AI-sökmotor som ger källhänvisningar. Kombinerar LLM med realtidssökning. Utmärkt för research.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Pro $20/mån</span>
+              <span class="tag">Källor</span>
+            </div>
+            <a href="https://perplexity.ai" target="_blank" rel="noopener" class="btn btn-demo" data-service="perplexity">Testa Perplexity →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🌐 Microsoft Copilot</h4>
+            <p>Microsofts AI-assistent, integrerad i Edge, Windows och Office. Bygger på GPT-4.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Pro $20/mån</span>
+              <span class="tag">Office-integration</span>
+            </div>
+            <a href="https://copilot.microsoft.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="copilot">Testa Copilot →</a>
+          </div>
+
+          <div class="service-card">
+            <h4>🌙 Poe</h4>
+            <p>Quoras plattform som ger tillgång till flera modeller: GPT-4, Claude, Llama, m.fl. i samma app.</p>
+            <div class="tags">
+              <span class="tag">Gratis</span>
+              <span class="tag">Flera modeller</span>
+            </div>
+            <a href="https://poe.com" target="_blank" rel="noopener" class="btn btn-demo" data-service="poe">Testa Poe →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Jämförelse</h2>
+        <table class="comparison-table">
+          <tr>
+            <th>Tjänst</th>
+            <th>Bäst för</th>
+            <th>Gratisversion</th>
+          </tr>
+          <tr>
+            <td>ChatGPT</td>
+            <td>Allround, stort ekosystem</td>
+            <td>Ja, med begränsningar</td>
+          </tr>
+          <tr>
+            <td>Claude</td>
+            <td>Kod, långa texter, analys</td>
+            <td>Ja, generöst</td>
+          </tr>
+          <tr>
+            <td>Gemini</td>
+            <td>Google-integration, sökning</td>
+            <td>Ja</td>
+          </tr>
+          <tr>
+            <td>Perplexity</td>
+            <td>Research, källhänvisningar</td>
+            <td>Ja</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="content-section">
+        <h2>Tips för bästa resultat</h2>
+        <ul class="feature-list">
+          <li><strong>Var specifik:</strong> Beskriv exakt vad du vill ha</li>
+          <li><strong>Ge kontext:</strong> Förklara bakgrund och syfte</li>
+          <li><strong>Iterera:</strong> Följ upp och förfina svaret</li>
+          <li><strong>Be om format:</strong> "Ge mig en punktlista" eller "Skriv som ett mail"</li>
+          <li><strong>Testkörning:</strong> Prova samma fråga i olika tjänster</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>💡 Prompt-exempel</h2>
+        <p>Kopiera och anpassa dessa promptar för dina behov:</p>
+
+        <div class="info-box">
+          <p><strong>Rollspel:</strong><br>
+          "Agera som en [erfaren marknadsförare]. Hjälp mig att [skriva en produktbeskrivning för min nya app]."</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Sammanfattning:</strong><br>
+          "Sammanfatta denna text i 3 punkter. Fokusera på de viktigaste insikterna: [klistra in text]"</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Översättning:</strong><br>
+          "Översätt följande till [engelska] med en [formell/informell] ton: [din text]"</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Brainstorming:</strong><br>
+          "Brainstorma 10 kreativa idéer för [en podcast om hållbart mode]. Var innovativ och tänk utanför boxen."</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Textförbättring:</strong><br>
+          "Förbättra denna text. Gör den mer [professionell/engagerande/koncis]: [din text]"</p>
+        </div>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Vilken tjänst är bäst om du behöver källhänvisningar till dina svar?</p>
+        <div class="quiz-options">
+          <div class="quiz-option">ChatGPT</div>
+          <div class="quiz-option">Claude</div>
+          <div class="quiz-option" data-correct="true">Perplexity</div>
+          <div class="quiz-option">Gemini</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-05.html" class="btn btn-secondary">← Föregående</a>
+        <a href="step-07.html" class="btn btn-primary">Nästa steg →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
