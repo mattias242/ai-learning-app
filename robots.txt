@@ -1,0 +1,6 @@
+# AI-Akademin robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ai-akademin.neomeda.se/sitemap.xml
