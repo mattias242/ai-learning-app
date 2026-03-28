@@ -7,6 +7,13 @@
   <title>AI-Akademin - Lär dig AI i 10 steg</title>
   <link rel="stylesheet" href="styles/main.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <script>
+    // Hide banner immediately if already dismissed
+    if (localStorage.getItem('banner-dismissed')) {
+      document.documentElement.classList.add('banner-hidden');
+    }
+  </script>
+  <script defer src="https://umami.neomeda.se/script.js" data-website-id="d4184555-20e2-4d0c-9250-2e64ca583b31"></script>
 </head>
 <body>
   <header class="header">
@@ -29,9 +36,17 @@
 
   <main>
     <div class="container">
+      <div class="session-banner" id="sessionBanner">
+        <div class="session-banner-content">
+          <span class="session-banner-icon">✅</span>
+          <p>Din progress sparas automatiskt i den här webbläsaren. Du kan stänga fliken och komma tillbaka senare &mdash; allt finns kvar!</p>
+        </div>
+        <button class="session-banner-close" aria-label="Stäng" onclick="document.getElementById('sessionBanner').remove(); localStorage.setItem('banner-dismissed','1')">✕</button>
+      </div>
+
       <section class="hero">
         <h1>Lär dig AI i 10 steg</h1>
-        <p>Från grundläggande begrepp till praktiska verktyg. Testa riktiga AI-tjänster direkt i kursen.</p>
+        <p>Spara tid, bli mer kreativ och forstå framtiden. En gratis, interaktiv kurs som tar dig från nybörjare till AI-användare.</p>
         <a href="steps/step-01.html" class="btn btn-primary">Börja lära dig</a>
       </section>
 
@@ -45,6 +60,7 @@
             <div class="step-content">
               <h3>Vad är AI?</h3>
               <p>Definition, historia och olika typer av artificiell intelligens.</p>
+              <span class="time-badge">⏱️ 3 min</span>
             </div>
           </a>
 
@@ -53,6 +69,7 @@
             <div class="step-content">
               <h3>Maskininlärning</h3>
               <p>Hur datorer lär sig från data utan att programmeras explicit.</p>
+              <span class="time-badge">⏱️ 4 min</span>
             </div>
           </a>
 
@@ -61,6 +78,7 @@
             <div class="step-content">
               <h3>Stora språkmodeller</h3>
               <p>Transformers, tokens och hur ChatGPT & Claude fungerar.</p>
+              <span class="time-badge">⏱️ 5 min</span>
             </div>
           </a>
 
@@ -70,6 +88,7 @@
             <div class="step-content">
               <h3>AI-modeller idag</h3>
               <p>GPT-4, Claude, Gemini, Llama - jämförelse av ledande modeller.</p>
+              <span class="time-badge">⏱️ 4 min</span>
             </div>
           </a>
 
@@ -78,6 +97,7 @@
             <div class="step-content">
               <h3>AI-leverantörer</h3>
               <p>OpenAI, Anthropic, Google, Meta - företagen bakom AI:n.</p>
+              <span class="time-badge">⏱️ 3 min</span>
             </div>
           </a>
 
@@ -87,6 +107,7 @@
             <div class="step-content">
               <h3>Chat & Text</h3>
               <p>ChatGPT, Claude, Gemini - praktiska verktyg för textgenerering.</p>
+              <span class="time-badge">⏱️ 5 min</span>
             </div>
           </a>
 
@@ -95,6 +116,7 @@
             <div class="step-content">
               <h3>Bildgenerering</h3>
               <p>DALL-E, Midjourney, Stable Diffusion - skapa bilder med AI.</p>
+              <span class="time-badge">⏱️ 5 min</span>
             </div>
           </a>
 
@@ -103,6 +125,7 @@
             <div class="step-content">
               <h3>Video & Animation</h3>
               <p>Sora, Runway, Pika - generera och redigera video med AI.</p>
+              <span class="time-badge">⏱️ 4 min</span>
             </div>
           </a>
 
@@ -111,6 +134,7 @@
             <div class="step-content">
               <h3>Musik & Ljud</h3>
               <p>Suno, Udio, ElevenLabs - skapa musik och röstkloning.</p>
+              <span class="time-badge">⏱️ 4 min</span>
             </div>
           </a>
 
@@ -119,6 +143,7 @@
             <div class="step-content">
               <h3>Programmering</h3>
               <p>GitHub Copilot, Claude Code, Cursor - AI som kodar åt dig.</p>
+              <span class="time-badge">⏱️ 5 min</span>
             </div>
           </a>
 
@@ -128,6 +153,7 @@
             <div class="step-content">
               <h3>Bonus: Svenska AI-tjänster</h3>
               <p>Utforska svenska AI-innovationer som Sana, Lovable och Berget.ai.</p>
+              <span class="time-badge">⏱️ 3 min</span>
             </div>
           </a>
         </div>
@@ -137,10 +163,10 @@
         <h2>Varför lära sig om AI?</h2>
         <p>AI förändrar hur vi arbetar, skapar och kommunicerar. Oavsett om du är nybörjare eller vill fördjupa dig, ger denna kurs dig en solid grund för att förstå och använda moderna AI-verktyg.</p>
         <ul class="feature-list" style="max-width: 400px; margin: var(--space-lg) auto; text-align: left;">
-          <li>Förstå hur AI faktiskt fungerar</li>
-          <li>Jämför olika modeller och tjänster</li>
-          <li>Testa verktyg direkt i kursen</li>
-          <li>Spara din framgång automatiskt</li>
+          <li>Spara timmar genom att automatisera vardagsuppgifter</li>
+          <li>Skapa bilder, musik och texter med enkla kommandon</li>
+          <li>Forstå tekniken som formar framtiden</li>
+          <li>Testa riktiga AI-verktyg direkt i kursen</li>
         </ul>
         <a href="steps/step-01.html" class="btn btn-primary">Börja nu - det är gratis</a>
       </section>
@@ -154,6 +180,7 @@
           Skapad med 🤖 AI-Akademin 2025
         </div>
         <div class="footer-links">
+          <a href="om.html">Om AI-Akademin</a>
           <a href="#" onclick="if(confirm('Vill du nollställa din framgång?')) { Progress.reset(); location.reload(); } return false;">Återställ framgång</a>
         </div>
       </div>

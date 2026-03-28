@@ -60,4 +60,12 @@
     <loc>https://ai-akademin.neomeda.se/steps/step-12-utvecklarverktyg.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://ai-akademin.neomeda.se/steps/step-13-risker-integritet.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ai-akademin.neomeda.se/om.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>

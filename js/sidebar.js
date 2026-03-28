@@ -14,7 +14,8 @@ const Sidebar = {
     { num: 9, title: 'Musik & Ljud', url: 'step-09.html' },
     { num: 10, title: 'Programmering', url: 'step-10.html' },
     { num: '🇸🇪', title: 'Svenska AI-tjänster', url: 'step-11-svenska-ai.html', bonus: true },
-    { num: '🛠️', title: 'Utvecklarverktyg', url: 'step-12-utvecklarverktyg.html', bonus: true }
+    { num: '🛠️', title: 'Utvecklarverktyg', url: 'step-12-utvecklarverktyg.html', bonus: true },
+    { num: '🔒', title: 'Risker & Integritet', url: 'step-13-risker-integritet.html', bonus: true }
   ],
 
   init() {
@@ -49,6 +50,15 @@ const Sidebar = {
       return '../glossary.html';
     }
     return 'glossary.html';
+  },
+
+  // Get about page path
+  getAboutPath() {
+    const path = window.location.pathname;
+    if (path.includes('/steps/')) {
+      return '../om.html';
+    }
+    return 'om.html';
   },
 
   // Get current step number from URL
@@ -162,6 +172,12 @@ const Sidebar = {
               <a href="${this.getGlossaryPath()}" class="sidebar-footer-link">
                 <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
                 <span>Ordlista</span>
+              </a>
+            </li>
+            <li>
+              <a href="${this.getAboutPath()}" class="sidebar-footer-link">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <span>Om AI-Akademin</span>
               </a>
             </li>
           </ul>

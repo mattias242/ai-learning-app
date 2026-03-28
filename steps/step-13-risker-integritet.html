@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risker, Integritet & Datasuveränitet - AI-Akademin</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <script defer src="https://umami.neomeda.se/script.js" data-website-id="d4184555-20e2-4d0c-9250-2e64ca583b31"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 100%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">Bonus: Integritet <span class="time-badge">⏱️ 5 min</span></span>
+        <h1>Risker, Integritet & Datasuveränitet</h1>
+        <p class="text-muted">Var hamnar din data? Vem äger den? Och vad säger lagen?</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Varför detta är viktigt</h2>
+        <p>Varje gång du skriver ett meddelande till ChatGPT, Claude eller Gemini skickas din text till servrar -- ofta i USA. Den kan användas för att förbättra modellen, lagras under lång tid, eller delas med tredjeparter. Att förstå dessa risker är avgörande för att använda AI ansvarsfullt.</p>
+
+        <div class="info-box">
+          <p><strong>Fördjupning:</strong> Denna sida kompletterar <a href="step-05b-etik.html">AI-etik & Risker</a> med fokus på integritet och dataskydd. Där täcks bredare etiska frågor som bias, transparens och miljöpåverkan.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Var hamnar din data?</h2>
+        <p>Det är viktigt att förstå var din information tar vägen när du använder AI-tjänster.</p>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>☁️ Molntjänster & servrar</h4>
+            <p>De flesta AI-tjänster körs på amerikanska molnplattformar (AWS, Azure, GCP). Din data lämnar Sverige och hamnar under amerikansk jurisdiktion, vilket påverkar dina rättigheter.</p>
+            <div class="tags">
+              <span class="tag">USA-server</span>
+              <span class="tag">Jurisdiktion</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🧠 Träningsdata</h4>
+            <p>Många gratistjänster använder dina konversationer för att träna framtida modeller -- om du inte aktivt väljer bort det. Kontrollera inställningarna för respektive tjänst.</p>
+            <div class="tags">
+              <span class="tag">Opt-out</span>
+              <span class="tag">Modellträning</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🗄️ Datalagring</h4>
+            <p>Konversationsloggar kan sparas i månader eller år. Uppladdade filer, bilder och dokument lagras ofta separat och under längre tid än vad du kanske förväntar dig.</p>
+            <div class="tags">
+              <span class="tag">Lagringstid</span>
+              <span class="tag">Loggning</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🔗 Tredjeparter</h4>
+            <p>Plugins, verktygsanrop (MCP, function calling) och API-integrationer innebär att din data kan passera flera företag i en enda konversation.</p>
+            <div class="tags">
+              <span class="tag">API</span>
+              <span class="tag">Plugins</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Datasuveränitet</h2>
+        <p>Datasuveränitet handlar om vem som kontrollerar din data -- och under vilket lands lagar den skyddas. För EU-medborgare finns viktiga skillnader beroende på var en tjänst är baserad.</p>
+
+        <table class="comparison-table">
+          <tr>
+            <th>Aspekt</th>
+            <th>EU/Sverige-baserade tjänster</th>
+            <th>USA-baserade tjänster</th>
+          </tr>
+          <tr>
+            <td>Dataskyddslagstiftning</td>
+            <td>GDPR gäller fullt ut</td>
+            <td>Varierar per delstat, svagare skydd</td>
+          </tr>
+          <tr>
+            <td>Myndighetsåtkomst</td>
+            <td>Kräver rättslig process enligt EU-lag</td>
+            <td>CLOUD Act kan ge FBI/NSA åtkomst</td>
+          </tr>
+          <tr>
+            <td>Rätt att radera data</td>
+            <td>Stark, lagstadgad rätt</td>
+            <td>Frivillig, varierar per företag</td>
+          </tr>
+          <tr>
+            <td>Dataportabilitet</td>
+            <td>Lagstadgad rätt att exportera</td>
+            <td>Ofta begränsad eller manuell</td>
+          </tr>
+          <tr>
+            <td>Serverplacering</td>
+            <td>Garanterat inom EU</td>
+            <td>Primärt USA, ibland globalt</td>
+          </tr>
+        </table>
+
+        <div class="info-box">
+          <p><strong>Tips:</strong> Vill du använda AI-tjänster med stärkt integritetsskydd? Se <a href="step-11-svenska-ai.html">Svenska AI-tjänster</a> för EU-baserade alternativ som Berget.ai och svenska modeller.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>GDPR & EU AI Act</h2>
+        <p>EU har infört lagstiftning som direkt påverkar hur AI-tjänster får behandla dina data.</p>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h4>🛡️ GDPR</h4>
+            <p>General Data Protection Regulation ger dig rätten att begära radering, exportera dina data och få veta hur de används. AI-leverantörer som behandlar EU-medborgares data måste följa GDPR.</p>
+            <div class="tags">
+              <span class="tag">Rätt att glömmas</span>
+              <span class="tag">Samtycke</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>🇪🇺 EU AI Act</h4>
+            <p>Världens första heltäckande AI-lagstiftning klassificerar AI-system i risknivåer. Hög-risk-system (t.ex. inom vård, rättsväsende) ställs inför strängare krav på transparens och granskning.</p>
+            <div class="tags">
+              <span class="tag">Riskklassificering</span>
+              <span class="tag">Transparens</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <h4>⚖️ Schrems II & datöverföringar</h4>
+            <p>EU-domstolen har ogiltigförklarat Privacy Shield, som reglerade dataöverföringar till USA. Det nya Data Privacy Framework (2023) ersätter det, men dess hållbarhet är omtvistad.</p>
+            <div class="tags">
+              <span class="tag">Dataöverföring</span>
+              <span class="tag">USA-EU</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Praktiska tips för att skydda din data</h2>
+
+        <ul class="feature-list">
+          <li><strong>Klistra inte in känslig information:</strong> Personnummer, lösenord, patientdata, företagshemligheter eller finansiell information hör inte hemma i AI-chattar.</li>
+          <li><strong>Kontrollera datapolicyn:</strong> Läs villkoren för varje AI-tjänst -- kan de använda dina konversationer för träning? Hur länge sparas data?</li>
+          <li><strong>Välj bort träning där det går:</strong> ChatGPT, Claude och Gemini har inställningar för att förhindra att dina chattar används för modellträning. Aktivera dessa.</li>
+          <li><strong>Använd företagskonton för känslig data:</strong> Business- och Enterprise-planer erbjuder vanligen dataskyddsavtal (DPA) och garanterar att data inte används för träning.</li>
+          <li><strong>Välj EU-baserade alternativ vid behov:</strong> För reglerade branscher (vård, juridik, finans) kan EU-hostade tjänster med GDPR-garanti vara ett krav.</li>
+          <li><strong>Överväg lokalt körda modeller:</strong> Verktyg som Ollama låter dig köra AI-modeller lokalt på din dator -- inga data lämnar din maskin.</li>
+        </ul>
+      </section>
+
+      <section class="quiz-card">
+        <h4>🧪 Testa dig själv</h4>
+        <p>Vad innebär datasuveränitet i AI-sammanhang?</p>
+        <div class="quiz-options">
+          <div class="quiz-option">Att AI:n bestämmer vad som händer med din data</div>
+          <div class="quiz-option" data-correct="true">Att du har kontroll över var din data lagras och under vilka lagar den skyddas</div>
+          <div class="quiz-option">Att all data automatiskt raderas efter en konversation</div>
+          <div class="quiz-option">Att AI-leverantörer delar data fritt mellan sig</div>
+        </div>
+      </section>
+
+      <nav class="step-nav">
+        <a href="step-12-utvecklarverktyg.html" class="btn btn-secondary">← Föregående</a>
+        <a href="../index.html" class="btn btn-primary">Tillbaka till start →</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="../js/progress.js"></script>
+  <script src="../js/sidebar.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

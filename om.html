@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om AI-Akademin - AI-Akademin</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <style>
+    .about-meta {
+      display: flex;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+      margin-top: var(--space-md);
+    }
+
+    .about-meta-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .disclaimer-box {
+      background: var(--bg-card);
+      border: 2px solid var(--accent);
+      border-radius: var(--border-radius);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+
+    .disclaimer-box h3 {
+      color: var(--accent);
+      margin-bottom: var(--space-sm);
+      font-size: 1rem;
+    }
+  </style>
+  <script defer src="https://umami.neomeda.se/script.js" data-website-id="d4184555-20e2-4d0c-9250-2e64ca583b31"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span>🤖</span>
+        <span>AI-Akademin</span>
+      </a>
+      <button class="theme-toggle" aria-label="Byt tema">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 0%"></div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="step-header">
+        <span class="step-badge">ℹ️ Om oss</span>
+        <h1>Om AI-Akademin</h1>
+        <p class="text-muted">Initiativet bakom kursen och vem som ligger bakom.</p>
+      </div>
+
+      <section class="content-section">
+        <h2>Vad är AI-Akademin?</h2>
+        <p>AI-Akademin är en gratis, svenskspråkig utbildningsresurs om artificiell intelligens. Målet är att göra AI begripligt och tillgängligt för alla -- oavsett teknisk bakgrund.</p>
+        <p>Kursen täcker allt från grunderna i hur AI fungerar till praktiska verktyg för text, bild, musik och kod. Den är uppbyggd som en resa i 10 steg med bonusmaterial för dig som vill fördjupa dig.</p>
+
+        <ul class="feature-list">
+          <li><strong>Gratis och öppen:</strong> Inget konto, inga avgifter, inga annonser.</li>
+          <li><strong>På svenska:</strong> Hela kursen är skriven på svenska med svenska exempel.</li>
+          <li><strong>Praktiskt fokus:</strong> Konkreta tips och verktyg du kan börja använda direkt.</li>
+          <li><strong>Anpassad för 2025:</strong> Täcker de senaste modellerna och tjänsterna.</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Vem ligger bakom?</h2>
+        <p>AI-Akademin skapades av <strong>Mattias Wahlberg</strong>, med ambitionen att göra AI-kunskapen mer tillgänglig på svenska.</p>
+        <p>AI-fältet rör sig snabbt och det kan vara svårt att orientera sig. AI-Akademin är ett försök att ge en klar, balanserad och uppdaterad bild -- utan att sälja något.</p>
+
+        <div class="about-meta">
+          <span class="about-meta-item">📅 Publicerad 2025</span>
+          <span class="about-meta-item">🌐 ai-akademin.neomeda.se</span>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Friskrivning & Aktualitet</h2>
+        <p>AI är ett område som förändras snabbt. Modeller, priser, funktioner och företag kan ha förändrats sedan dessa sidor skrevs.</p>
+
+        <div class="disclaimer-box">
+          <h3>⚠️ Viktigt att veta</h3>
+          <p>Informationen på AI-Akademin är avsedd som en introduktion och utgångspunkt. Den kan ha blivit inaktuell sedan den publicerades. Kontrollera alltid aktuell information direkt hos respektive leverantör eller tjänst innan du fattar beslut baserade på innehållet här.</p>
+        </div>
+
+        <p class="text-muted" style="margin-top: var(--space-lg); font-size: 0.9rem;">AI-Akademin tillhandahålls i befintligt skick, i utbildningssyfte, utan garantier om aktualitet eller fullständighet.</p>
+      </section>
+
+      <nav class="step-nav">
+        <a href="index.html" class="btn btn-secondary">← Tillbaka till kursen</a>
+      </nav>
+    </div>
+  </main>
+
+  <script src="js/progress.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
