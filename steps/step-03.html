@@ -6,6 +6,7 @@
   <title>Steg 3: Stora språkmodeller - AI-Akademin</title>
   <link rel="stylesheet" href="../styles/main.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <script defer src="https://umami.neomeda.se/script.js" data-website-id="d4184555-20e2-4d0c-9250-2e64ca583b31"></script>
 </head>
 <body>
   <header class="header">
@@ -29,7 +30,7 @@
   <main>
     <div class="container">
       <div class="step-header">
-        <span class="step-badge">Steg 3 av 10</span>
+        <span class="step-badge">Steg 3 av 10 <span class="time-badge">⏱️ 5 min</span></span>
         <h1>Stora språkmodeller (LLM)</h1>
         <p class="text-muted">Tekniken bakom ChatGPT och Claude - hur de förstår och genererar text.</p>
       </div>
@@ -39,7 +40,7 @@
         <p><strong>Large Language Models (LLM)</strong> är neurala nätverk tränade på enorma mängder text för att förstå och generera språk.</p>
 
         <div class="info-box">
-          <p><strong>Kärnuppgift:</strong> Förutsäga nästa ord. "Himlen är _____" → "blå". Från denna enkla uppgift uppstår förmåliga svar.</p>
+          <p><strong>Tänk autofyll i mobilen - fast på steroider.</strong> Du vet hur telefonen föreslår nästa ord när du skriver? LLM:er gör exakt samma sak, fast med hela meningar, stycken och dokument. Från den enkla uppgiften att gissa nästa ord uppstår förmågan att skriva, resonera och lösa problem.</p>
         </div>
       </section>
 
@@ -60,7 +61,7 @@
         <div class="service-grid">
           <div class="service-card">
             <h4>🧩 Tokens</h4>
-            <p>Text delas upp i "tokens" - bitar av ord. "Fantastiskt" kan bli ["Fan", "tast", "iskt"]. GPT-4 hanterar ~128K tokens.</p>
+            <p>AI läser inte ord som vi gör - den bryter ner text i små bitar, ungefär som stavelser. "Fantastiskt" blir typ ["Fan", "tast", "iskt"]. Fler tokens = längre text som AI:n kan hantera.</p>
           </div>
 
           <div class="service-card">
@@ -138,6 +139,15 @@
               <li>Kan vara översäkert felaktig</li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section class="try-it-section">
+        <h3>🎯 Din tur!</h3>
+        <p>Fråga en AI hur den själv fungerar - svaret kan överraska dig:</p>
+        <div class="prompt-card">
+          <code>Förklara hur du fungerar under huven. Vad händer steg för steg när jag skickar ett meddelande till dig?</code>
+          <button class="copy-btn" onclick="copyPrompt(this)">Kopiera</button>
         </div>
       </section>
 

@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initProgress();
   initQuiz();
   initServiceLinks();
+  initLastModified();
 });
 
 // Theme Management
@@ -117,6 +118,36 @@ function initServiceLinks() {
       // Could add analytics here
     });
   });
+}
+
+// Copy to clipboard
+function copyPrompt(btn) {
+  const card = btn.closest('.prompt-card');
+  const code = card.querySelector('code');
+  const text = code.textContent;
+
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = 'Kopierad!';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = 'Kopiera';
+      btn.classList.remove('copied');
+    }, 2000);
+  });
+}
+
+// Last Modified Date Stamp
+function initLastModified() {
+  const stepNav = document.querySelector('.step-nav');
+  if (!stepNav) return;
+
+  const date = new Date(document.lastModified);
+  const formatted = date.toLocaleDateString('sv-SE', { day: 'numeric', month: 'long', year: 'numeric' });
+
+  const stamp = document.createElement('p');
+  stamp.className = 'page-updated';
+  stamp.textContent = `Uppdaterad: ${formatted}`;
+  stepNav.insertAdjacentElement('afterend', stamp);
 }
 
 // Utility: Smooth scroll to element

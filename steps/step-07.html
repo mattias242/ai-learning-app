@@ -6,6 +6,7 @@
   <title>Steg 7: Bildgenerering - AI-Akademin</title>
   <link rel="stylesheet" href="../styles/main.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <script defer src="https://umami.neomeda.se/script.js" data-website-id="d4184555-20e2-4d0c-9250-2e64ca583b31"></script>
 </head>
 <body>
   <header class="header">
@@ -29,7 +30,7 @@
   <main>
     <div class="container">
       <div class="step-header">
-        <span class="step-badge">Steg 7 av 10</span>
+        <span class="step-badge">Steg 7 av 10 <span class="time-badge">⏱️ 5 min</span></span>
         <h1>Bildgenerering</h1>
         <p class="text-muted">Skapa bilder från textbeskrivningar med AI-drivna verktyg.</p>
       </div>
@@ -40,6 +41,26 @@
 
         <div class="info-box">
           <p><strong>Exempel-prompt:</strong> "En katt som läser en bok i ett mysigt bibliotek, digital art, varm belysning"</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Dålig prompt vs Bra prompt</h2>
+        <p>Skillnaden i resultat är enorm. Jämför:</p>
+        <div class="prompt-compare">
+          <div class="prompt-bad">
+            <h4>❌ Dålig prompt</h4>
+            <p>"en hund"</p>
+            <p class="text-muted" style="font-size:0.85rem; margin:0">Resultat: En generisk clipart-hund utan personlighet eller stil.</p>
+          </div>
+          <div class="prompt-good">
+            <h4>✅ Bra prompt</h4>
+            <p>"En fotorealistisk golden retriever som springer genom en äng i solnedgång, varmt ljus, bokeh-bakgrund, National Geographic-stil, 4K"</p>
+            <p class="text-muted" style="font-size:0.85rem; margin:0">Resultat: En fantastisk, detaljrik bild med stämning och karaktär.</p>
+          </div>
+        </div>
+        <div class="info-box">
+          <p><strong>Tumregel:</strong> Ju mer detaljer du ger (stil, belysning, komposition, stämning), desto bättre resultat.</p>
         </div>
       </section>
 
@@ -196,6 +217,16 @@
           <p><strong>Porträtt:</strong><br>
           "Portrait of an elderly woman with kind eyes and silver hair, natural wrinkles, warm smile, Rembrandt lighting, oil painting style"</p>
         </div>
+      </section>
+
+      <section class="try-it-section">
+        <h3>🎯 Din tur!</h3>
+        <p>Testa skillnaden mellan en dålig och bra prompt! Kopiera den detaljerade prompten och prova i <a href="https://gemini.google.com" target="_blank">Gemini</a> eller <a href="https://chat.openai.com" target="_blank">ChatGPT</a>:</p>
+        <div class="prompt-card">
+          <code>En fotorealistisk golden retriever som springer genom en äng i solnedgång, varmt ljus, bokeh-bakgrund, National Geographic-stil, 4K</code>
+          <button class="copy-btn" onclick="copyPrompt(this)">Kopiera</button>
+        </div>
+        <p>Prova sedan samma bild med bara "en hund" - ser du skillnaden?</p>
       </section>
 
       <section class="quiz-card">

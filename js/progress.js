@@ -1,4 +1,4 @@
-// Progress tracking with localStorage
+// Progress tracking with localStorage (persists across sessions)
 
 const Progress = {
   STORAGE_KEY: 'ai-learning-progress',

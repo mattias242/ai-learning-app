@@ -6,6 +6,7 @@
   <title>Steg 6: Chat & Text - AI-Akademin</title>
   <link rel="stylesheet" href="../styles/main.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <script defer src="https://umami.neomeda.se/script.js" data-website-id="d4184555-20e2-4d0c-9250-2e64ca583b31"></script>
 </head>
 <body>
   <header class="header">
@@ -29,7 +30,7 @@
   <main>
     <div class="container">
       <div class="step-header">
-        <span class="step-badge">Steg 6 av 10</span>
+        <span class="step-badge">Steg 6 av 10 <span class="time-badge">⏱️ 5 min</span></span>
         <h1>Chat & Text-tjänster</h1>
         <p class="text-muted">Praktiska verktyg för att chatta med AI och generera text.</p>
       </div>
@@ -160,33 +161,31 @@
       </section>
 
       <section class="content-section">
-        <h2>💡 Prompt-exempel</h2>
-        <p>Kopiera och anpassa dessa promptar för dina behov:</p>
+        <h2>💡 Tre promptar du kan testa NU</h2>
+        <p>Kopiera en prompt, klistra in i valfri AI-chat, och se magin hända:</p>
 
-        <div class="info-box">
-          <p><strong>Rollspel:</strong><br>
-          "Agera som en [erfaren marknadsförare]. Hjälp mig att [skriva en produktbeskrivning för min nya app]."</p>
+        <h4>💼 För jobbet</h4>
+        <div class="prompt-card">
+          <code>Jag ska skicka ett mejl till min chef om att jag behöver flytta ett möte från tisdag till torsdag. Skriv ett kort, professionellt mejl på svenska. Tonen ska vara vänlig men koncis.</code>
+          <button class="copy-btn" onclick="copyPrompt(this)">Kopiera</button>
         </div>
 
-        <div class="info-box">
-          <p><strong>Sammanfattning:</strong><br>
-          "Sammanfatta denna text i 3 punkter. Fokusera på de viktigaste insikterna: [klistra in text]"</p>
+        <h4>🏠 För vardagen</h4>
+        <div class="prompt-card">
+          <code>Jag har kyckling, ris, broccoli och sojasås hemma. Ge mig ett enkelt recept som tar max 20 minuter att laga. Skriv steg för steg.</code>
+          <button class="copy-btn" onclick="copyPrompt(this)">Kopiera</button>
         </div>
 
-        <div class="info-box">
-          <p><strong>Översättning:</strong><br>
-          "Översätt följande till [engelska] med en [formell/informell] ton: [din text]"</p>
+        <h4>🎨 För kreativiteten</h4>
+        <div class="prompt-card">
+          <code>Jag vill starta en podcast om [ditt intresse]. Brainstorma 5 unika episodidéer med catchy titlar och en kort pitch för varje. Tänk utanför boxen!</code>
+          <button class="copy-btn" onclick="copyPrompt(this)">Kopiera</button>
         </div>
+      </section>
 
-        <div class="info-box">
-          <p><strong>Brainstorming:</strong><br>
-          "Brainstorma 10 kreativa idéer för [en podcast om hållbart mode]. Var innovativ och tänk utanför boxen."</p>
-        </div>
-
-        <div class="info-box">
-          <p><strong>Textförbättring:</strong><br>
-          "Förbättra denna text. Gör den mer [professionell/engagerande/koncis]: [din text]"</p>
-        </div>
+      <section class="try-it-section">
+        <h3>🎯 Din tur!</h3>
+        <p>Det här är vändpunkten - nu testar du på riktigt! Välj en av promptarna ovan, kopiera den och klistra in i <a href="https://chat.openai.com" target="_blank">ChatGPT</a> eller <a href="https://claude.ai" target="_blank">Claude</a>. Anpassa den efter ditt behov och se vad som händer!</p>
       </section>
 
       <section class="quiz-card">

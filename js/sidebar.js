@@ -3,6 +3,7 @@
 const Sidebar = {
   STEPS: [
     { num: 1, title: 'Vad är AI?', url: 'step-01.html' },
+    { num: '🔒', title: 'Risker & Integritet', url: 'step-13-risker-integritet.html', bonus: true },
     { num: 2, title: 'Maskininlärning', url: 'step-02.html' },
     { num: 3, title: 'Stora språkmodeller', url: 'step-03.html' },
     { num: 4, title: 'AI-modeller idag', url: 'step-04.html' },
@@ -14,8 +15,7 @@ const Sidebar = {
     { num: 9, title: 'Musik & Ljud', url: 'step-09.html' },
     { num: 10, title: 'Programmering', url: 'step-10.html' },
     { num: '🇸🇪', title: 'Svenska AI-tjänster', url: 'step-11-svenska-ai.html', bonus: true },
-    { num: '🛠️', title: 'Utvecklarverktyg', url: 'step-12-utvecklarverktyg.html', bonus: true },
-    { num: '🔒', title: 'Risker & Integritet', url: 'step-13-risker-integritet.html', bonus: true }
+    { num: '🛠️', title: 'Utvecklarverktyg', url: 'step-12-utvecklarverktyg.html', bonus: true }
   ],
 
   init() {
